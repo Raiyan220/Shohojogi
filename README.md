@@ -8,6 +8,14 @@
 
 ---
 
+## 📸 Live Screenshot
+
+<p align="center">
+  <img src="./screenshots/shohojogi_home.png" alt="Shohojogi Platform Landing Page" width="720" />
+</p>
+
+---
+
 ## 📋 Table of Contents
 
 - [Overview](#overview)
